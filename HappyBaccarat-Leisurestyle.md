@@ -11,6 +11,6 @@ Game Features:
 • Game interface beautiful, smooth operation
 
 Game tips:
-Feedback  E-mail: weiketscite@163.com
-Contact   Q Q: 920191618
+Feedback  E-mail: weiketscite@163.com                                                                              
+Contact   Q Q: 920191618                                                                                           
 Phone   +86 18783340832 
