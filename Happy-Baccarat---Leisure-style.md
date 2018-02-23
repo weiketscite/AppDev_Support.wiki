@@ -11,4 +11,3 @@ Game Features:
 • Game interface beautiful, smooth operation
 
 Game Interface
-
