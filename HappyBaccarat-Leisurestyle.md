@@ -9,4 +9,8 @@ Game Features:
 • Starters get 1000 Chips
 • When the balance is zero, you can instantly extract 1000 to continue the game.
 • Game interface beautiful, smooth operation
-Game Interface
+
+Game tips:
+Feedback  E-mail: weiketscite@163.com
+Contact   Q Q: 920191618
+Phone   +86 18783340832 
